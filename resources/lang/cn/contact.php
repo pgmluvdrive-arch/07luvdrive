@@ -1,0 +1,20 @@
+<?php
+return [
+   "text_title_contact" => "利大，曼谷和周围的第一租车服务",
+   "text_detail_contact" => "利大，曼谷每日和每月汽车租赁服务，我们的汽车是高品质汽车 最新款式，现代，舒适，并且注重最大程度的安全，所有汽车都是安全车型，有安全气囊（Airbag）和ABS制动系统。",
+   "text_detail_contact2" => "我们汽车有多种类型，包括轿车、皮卡车、多用途车、四轮驱动车和面包车，为了支持所有租赁目的，比如：用于旅行，用于做商业和舒适和私密地前往任何您想去的地方。我们提供所有高品质的汽车租赁服务，价格公道，提供友好的服务并所有租赁汽车均享有一级保险。我们还提供到您住宿的送和接车服务，并且有租车建议，满足客户的需求，因为您是我们的很重要的人。",
+   "text_title_questions_service_problems" => "Questions or Service Problems",
+   "text_press_1" => "Press 1",
+   "text_detail_press_1" => "Book Vehicle",
+   "text_press_2" => "Press 2",
+   "text_detail_press_2" => "Report Accident",
+   "text_press_3" => "Press 3",
+   "text_detail_press_3" => "Accounting and Finance",
+   "text_press_4" => "Press 4",
+   "text_detail_press_4" => "Human Resources",
+   "text_press_5" => "Press 5",
+   "text_detail_press_5" => "Customer Service",
+   "text_other_contact" => "Others",
+   "text_title_more_information" => "Contact Us For More Information",
+   "text_description" => "描述",
+];

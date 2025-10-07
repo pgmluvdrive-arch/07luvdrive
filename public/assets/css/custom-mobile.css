@@ -1,0 +1,535 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit&family=Noto+Serif+SC&display=swap');
+body{
+    font-family: 'Kanit', 'Noto Serif SC', serif!important;
+    color: #424242!important;
+}
+.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6{
+    line-height: 1.5!important;
+}
+.text-orange{
+    color: #fa4e40!important;
+}
+.coupon-text-fix {
+    margin-top: -50px!important;
+    font-weight: 600!important;
+    font-size: 16px!important;
+    font-family: 'Kanit', 'Noto Serif SC', serif!important;
+}
+.new-fix-tag-position {
+    left: -4.8%!important;
+    top: 20%!important;
+}
+.new-fix-tag-position::after{
+    margin: -1px 0 0 -17px!important;
+}
+.card-img-fix {
+    position: relative;
+    width: 100% !important;
+    left: 0px !important;
+    margin-top: -40px !important;
+}
+
+.bg-circle35{
+    width: 35px;
+    height: 35px;
+    font-size: 25px;
+    display: flex;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    background: linear-gradient(to right bottom, #f15a21, #f75433, #fb4e42, #fe4951, #ff465f);
+    border-radius: 50%;
+}
+
+.bg-circle{
+    width: 25px;
+    height: 25px;
+    font-size: 16px;
+    display: flex;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    background: linear-gradient(to right bottom, #f15a21, #f75433, #fb4e42, #fe4951, #ff465f);
+    border-radius: 50%;
+}
+
+
+/*font-size*/
+.fontsize-sm-11{
+    font-size: 11px!important;
+}
+.fontsize-sm-14{
+    font-size: 14px!important;
+}
+.fontsize-sm-16{
+    font-size: 16px!important;
+}
+.fontsize-sm-18{
+    font-size: 18px!important;
+}
+.fontsize-sm-20{
+    font-size: 20px!important;
+}
+.fontsize-sm-24{
+    font-size: 24px!important;
+}
+.fontsize-sm-34{
+    font-size: 34px!important;
+}
+.w-sm-35{
+    width: 35%!important;
+}
+.w-sm-45{
+    width: 45%!important;
+}
+.w-sm-48{
+    width: 48%!important;
+}
+.w-sm-100{
+    width: 100%!important;
+}
+
+.line-height-1-2{
+    line-height: 1.2;
+}
+.border-bottom-orange-2{
+    border-bottom: 2px solid #FF6633;
+}
+.animation-flash-3{
+    animation: flash linear 3s infinite;
+}
+.animation-shake-05{
+    animation: shake 0.5s;
+    animation-iteration-count: infinite;
+}
+.img-tag-branch{
+    width: 60px;
+    margin-left: -4px;
+    margin-top: -8px;
+}
+.text-red{
+    color: #f00;
+}
+.bg-ffffffa1{
+    background: #ffffffa1;
+}
+.rounded-10{
+    border-radius: 10px;
+}
+.rounded-50{
+    border-radius: 50px;
+}
+
+.logo-round{
+    position: relative;
+    width: 120px;
+    height: 120px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 1px solid #ced4da;
+    background: #fbfbfb;
+}
+.logo-round img{
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+
+.padding-sm-11{
+    padding: 11px 0px!important
+}
+
+.bg-mb {
+    background: url(../images/mobile_bg_1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.load-wrap{
+    background: #f6f6f6 url(../images/load.gif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100px;
+    position: fixed;
+    display: inline-block;
+}
+.booking-bg{
+    width: 100%;
+    max-width: 510px;
+    height: 300px;
+    filter: blur(3px);
+    display: inline-block;
+    z-index: 0;
+    left: 0;
+    top: 0;
+    position: absolute;
+    background: url(../images/bg-mobile-booking-city.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.bg-booking-car{
+    width: 100%;
+    background-image: url(../images/bg-mobile-booking-car.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.text-user-wrap{
+    display: inline-flex;
+    width: 100px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.booking-icon{
+    position: absolute;
+    top: -28px;
+    left: 32px;
+}
+.box-popup{
+    display: block;
+    z-index: 10;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 800px;
+    max-height: 600px;
+    overflow-y: auto;
+}
+.close{
+    opacity: 1;
+}
+.progress-bar-orange {
+    background: linear-gradient(to right bottom, #f15a21, #f75433, #fb4e42, #fe4951, #ff465f)!important;
+}
+/* datepicker */
+.dcalendarpicker .dudp__wrapper{
+    font-family: "prompt","Helvetica","sans-serif" !important;
+    font-size: 16px !important;
+}
+.dcalendarpicker.dp__open .dudp__wrapper {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1);
+    height: 445px;
+}
+.dudp__wrapper[data-theme='orange'] .dudp__calendar-header{
+    background: linear-gradient(to right bottom, #f15a21, #f75433, #fb4e42, #fe4951, #ff465f)!important;
+    color: #fff!important;
+}
+.dcalendarpicker .dudp__cal-container .dudp__calendar .dudp__cal-week .dudp__date.range-from:before, .dcalendarpicker .dudp__cal-container .dudp__calendar .dudp__cal-week .dudp__date.range-to:before, .dcalendarpicker .dudp__cal-container .dudp__calendar .dudp__cal-week .dudp__date.selected:before{
+    background: linear-gradient(to right bottom, #f15a21, #f75433, #fb4e42, #fe4951, #ff465f)!important;
+}
+.dcalendarpicker .dudp__cal-container .dudp__calendar .dudp__cal-week .dudp__date.current{
+    color: #ff6633;
+}
+.dcalendarpicker .dudp__cal-container .dudp__calendar .dudp__cal-week .dudp__date:not(.disabled):not(.selected):not(.range-from):not(.range-to):hover:before{
+    background-color: rgb(255 87 34 / 28%)!important;
+}
+.dcalendarpicker .dudp__cal-container .dudp__calendar .dudp__cal-week .dudp__date.range-from{
+    background-color: rgb(255 87 34 / 28%)!important;
+}
+.dcalendarpicker .dudp__cal-container .dudp__calendar .dudp__cal-week .dudp__date.in-range{
+    background-color: rgb(255 87 34 / 28%)!important;
+}
+.dcalendarpicker .dudp__cal-container .dudp__calendar .dudp__cal-week .dudp__date.range-to{
+    background-color: rgb(255 87 34 / 28%)!important;
+}
+/* end datepicker */
+
+/* ui-timepicker */
+.ui-timepicker-wrapper {
+   width: 9.6em !important;
+ }
+/* end ui-timepicker */
+
+/*random*/
+.lucky-bg{
+    background: url(../images/random/3-3-find-word/bg-find-word.jpg);
+    background-size: cover;
+    background-position: bottom;
+    padding: 10px 0;
+}
+.lucky-bg .show-random-code{
+    background: rgba(0,0,0,0.6)!important;
+}
+.text-title-random{
+    transform: rotate(355deg);
+}
+.text-shadow-title{
+    text-shadow: 0px 3px 0 #db0000, 1px 4px 0 #db0000, 3px 4px 0 #db0000;
+}
+.text-shadow-c90303{
+    text-shadow: 3px 4px 1px #c90303;
+}
+.text-border-red {
+    -webkit-text-stroke-width: 3px;
+    -webkit-text-stroke-color: white;
+    text-shadow: 7px 6px 2px red;
+    font-weight: bold;
+    font-style: italic;
+}
+.box-message-random{
+    background: #fff;
+    border-radius: 1rem!important;
+}
+.box-loading-random{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    transition: all .3s;
+    padding: 15%;
+}
+.btn-close-random{
+    position: absolute;
+    z-index: 9;
+    right: -10;
+    top: 0;
+}
+
+/*card*/
+.flip-card-main {
+     position: relative;
+     width: 360px;
+     height: 300px;
+}
+ .flip-card {
+     width: 30%;
+     position: absolute;
+     transition: all .3s;
+}
+ .card_1 {
+     top: 0;
+     left: 0;
+}
+ .card_2 {
+     top: 0;
+     left: 33%;
+}
+ .card_3 {
+     top: 0;
+     left: 66%;
+}
+ .card_4 {
+     top: 50%;
+     left: 0;
+}
+ .card_5 {
+     top: 50%;
+     left: 33%;
+}
+ .card_6 {
+     top: 50%;
+     left: 66%;
+}
+ .flip-card-inner {
+     position: relative;
+     width: 100%;
+     height: 100%;
+     text-align: center;
+     top: 0;
+     transition: all .6s;
+     transform-style: preserve-3d;
+     cursor: pointer;
+}
+ .flip-card-inner-flip {
+     transform: rotateY(180deg);
+}
+ .flip-card-inner-flip-delay {
+     transform: rotateY(180deg);
+     transition-delay: 2s;
+     transition-timing-function: ease-in-out;
+}
+ .flip-card-front, .flip-card-back {
+     position: absolute;
+     width: 100%;
+     height: 100%;
+     -webkit-backface-visibility: hidden;
+     backface-visibility: hidden;
+}
+ .flip-card-back-spin {
+     position: absolute;
+     width: 100%;
+     height: 100%;
+     -webkit-backface-visibility: hidden;
+     backface-visibility: hidden;
+     display: none;
+     transform: rotateY(180deg);
+}
+ .flip-card-back {
+     transform: rotateY(180deg);
+}
+ .select_card {
+     top: -100px;
+     opacity: 0 !important;
+     transition: all .4s;
+}
+.modal-card-selected {
+     width: 100% !important;
+     left: 0;
+}
+.modal-card-selected .btn-close-random{
+    top: 30;
+}
+.fontsize-sm-10{
+    font-size: 10px!important;
+}
+.fontsize-sm-12{
+    font-size: 12px!important;
+}
+.fontsize-sm-14{
+    font-size: 14px!important;
+}
+.mascot-fix-icon{
+    bottom: 11%;
+    width: 100px;
+    right: 2px;
+}
+}
+
+@media only screen and (min-width: 540px) {
+     .flip-card-main {
+         width: 540px;
+         height: 460px;
+    }
+}
+
+@media only screen and (min-width: 992px) {
+     .flip-card-main {
+         width: 100%;
+         max-width: 600px;
+         height: 500px;
+    }
+}
+
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg); }
+  50% { transform: rotate(0eg); }
+  75% { transform: rotate(-5deg); }
+  100% { transform: rotate(0deg); }
+}
+/**/
+.birthday-gift {
+  position: relative;
+}
+
+/*.birthday-gift:before {
+  content:"";
+  position: absolute;
+  width: 170px;
+  height:20px;
+  border-radius:50%;
+  background-color: rgba(0,0,0,0.4);
+  top:90px;
+  left:-10px;
+}
+*/
+input#click {
+  display: none;
+}
+
+.gift {
+    position: relative;
+    height: 346px;
+    background-image: url(../images/random/happy-new-year-2023/box-body.png);
+    background-size: 83%;
+    background-repeat: no-repeat;
+    background-position-y: bottom;
+    background-position-x: center;
+}
+
+/*.gift:before {
+  content:"";
+  position: absolute;
+  width: 25px;
+  height: 100px;
+  background-color: #e76f51;
+  left:62px;
+}
+
+.gift:after {
+  content:"";
+  position: absolute;
+  box-shadow: inset 0 10px rgba(0,0,0,0.3);
+  width: 150px;
+  height: 100px;
+}*/
+
+.click {
+    position: absolute;
+    /*background-color: #e9c46a;*/
+    height: 100%;
+    width: 88%;
+    background-image: url(../images/random/happy-new-year-2023/box-lid.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position-y: center;
+    background-position-x: center;
+    /*width: 170px;
+    height: 40px;*/
+    top:-40px;
+    left: 19px;
+    transform-origin: bottom left;
+    transition: .3s;
+    cursor: pointer;
+}
+
+/*.click:before {
+  content:"";
+  position: absolute;
+  width: 25px;
+  height: 40px;
+  background-color: #e76f51;
+  left:69px;
+}
+
+.click:after {
+  content:"";
+  position: absolute;
+  width: 5px;
+  height: 0;
+  border-bottom: 30px solid #e76f51;
+  border-top: 30px solid #e76f51;
+  border-left: 0px solid transparent;
+  border-right: 30px solid transparent;
+  transform: rotate(-90deg);
+  left:65px;
+  top:-47px;
+}*/
+
+#click:checked + .click {
+  /*transform: rotate(-110deg) scaleX(0.85);*/
+}
+
+.wishes {
+  position: absolute;
+  transition: .5s;
+  color: #333;
+  font-size: 37px;
+  text-align: center;
+  z-index:-1;
+  left:5px;
+}
+
+/*#click:checked ~ .wishes {
+  transform: translateY(-100px);
+}
+
+#click:checked ~ .sparkles {
+  display: block;
+}*/
+
+@media only screen and (max-width: 1024px) and (min-width: 769px) {
+    .font-score{
+        padding-left: 35%;
+        padding-top: 5%;
+    }
+}

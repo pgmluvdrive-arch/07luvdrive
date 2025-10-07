@@ -1,0 +1,20 @@
+<?php
+return [
+   "text_location" => "สนามบินภูเก็ต",
+   "text_buliding_name" => "อาคาร International",
+   "text_pickup_info1" => "สถานที่รับรถ : อาคาร International  ชั้น 1  ประตู 2  (ออกจากประตู 2 แล้วเลี้ยวซ้ายไปที่เสา E)",
+   "text_dropoff_info1" => "สถานที่คืนรถ : อาคาร International ชั้น 2  ประตู 1",
+   "text_buliding_domestic" => "อาคาร Domestic",
+   "text_pickup_domestic_info1" => "สถานที่รับรถ : อาคาร Domestic  ชั้น 1  ประตู 1",
+   "text_dropoff_domestic_info1" => "สถานที่คืนรถ : อาคาร Domestic ชั้น 2  ประตู 1",
+   "text_location_don_mueang_airport" => "สนามบินดอนเมือง",
+   "text_buliding_t1" => "อาคาร T1",
+   "text_pickup_t1_info1" => "สถานที่รับรถ : T1 ชั้น 3 ประตู 4",
+   "text_dropoff_t1_info1" => "สถานที่คืนรถ : T1 ชั้น 2 ประตู 4",
+   "text_buliding_t2" => "อาคาร T2",
+   "text_pickup_t2_info1" => "สถานที่รับรถ : T2  ชั้น 3 ประตู 14",
+   "text_dropoff_t2_info1" => "สถานที่คืนรถ : T2  ชั้น 2 ประตู 14",
+   "text_buliding_suvarnabhumi_international_airport" => "สนามบินสุวรรณภูมิ",
+   "text_pickup_suvarnabhumi_international_airport_info1" => "สถานที่รับรถ : ชั้น 4 ประตู 4",
+   "text_dropoff_suvarnabhumi_international_airport_info1" => "สถานที่คืนรถ : ชั้น 4  ประตู 4",
+];

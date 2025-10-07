@@ -1,0 +1,52 @@
+.border-unsuccess{
+  border: 2px solid #fb4e42;
+  box-shadow: 2px 2px 8px #cfcfcf;
+}
+.border-success{
+  border: 2px solid #009635;
+  box-shadow: 2px 2px 8px #cfcfcf;
+}
+
+/*
+
+.input-maintenance {
+  width: 120px;
+}
+
+.truncate {
+  width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.border-double{
+  border: 10px double #bfb9b9;
+}
+
+.border-shadow-red{
+  box-shadow: 4px 4px 5px 0px #ff0000;
+}
+
+.border-shadow-green{
+  box-shadow: 4px 4px 5px 0px #09cf34;
+}
+
+.show-item {
+  display: block;
+  height: 70px;
+}
+
+.mouse-pointer {
+  cursor: pointer;
+}
+
+.border-left-ff6633 {
+  border-left: 1px solid #FF6633;
+}
+
+.select2-results__group {
+  color: #b7b7bc !important;
+}
+
+*/

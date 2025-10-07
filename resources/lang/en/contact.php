@@ -1,0 +1,20 @@
+<?php
+return [
+   "text_title_contact" => "#1 Car Rent Company in Thailand",
+   "text_detail_contact" => "Luv Driver provides car rental service in Bangkok daily or monthly. High-quality new modern vehicles are comfortable and provide a high level of safety. All vehicles are equipped with airbags and ABS breaking systems. Multiple vehicles are available, including sedans, trucks, SUVs, four-wheel drives, and vans to meet the customer's needs. No matter if traveling, business, or pleasure anywhere the customer wishes. We provide the highest quality vehicles at fair prices and friendly customer service. All vehicles are covered with the highest level of insurance.",
+   "text_detail_contact2" => "We also provide vehicle delivery and pick up straight to the customer or listed location. While advising the customer what car is best for them because you are important to us.",
+   "text_title_questions_service_problems" => "Questions or Service Problems",
+   "text_press_1" => "Press 1",
+   "text_detail_press_1" => "Book Vehicle",
+   "text_press_2" => "Press 2",
+   "text_detail_press_2" => "Report Accident",
+   "text_press_3" => "Press 3",
+   "text_detail_press_3" => "Accounting and Finance",
+   "text_press_4" => "Press 4",
+   "text_detail_press_4" => "Human Resources",
+   "text_press_5" => "Press 5",
+   "text_detail_press_5" => "Customer Service",
+   "text_other_contact" => "Others",
+   "text_title_more_information" => "Contact Us For More Information",
+   "text_description" => "Description",
+];

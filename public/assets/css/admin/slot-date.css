@@ -1,0 +1,287 @@
+.header-date[data-slot_date="1"]{
+  left: 1px;
+}
+.header-date[data-slot_date="2"]{
+  left: 38px;
+}
+.header-date[data-slot_date="3"]{
+  left: 75px;
+}
+.header-date[data-slot_date="4"]{
+  left: 112px;
+}
+.header-date[data-slot_date="5"]{
+  left: 149px;
+}
+.header-date[data-slot_date="6"]{
+  left: 186px;
+}
+.header-date[data-slot_date="7"]{
+  left: 223px;
+}
+.header-date[data-slot_date="8"]{
+  left: 260px;
+}
+.header-date[data-slot_date="9"]{
+  left: 297px;
+}
+.header-date[data-slot_date="10"]{
+  left: 334px;
+}
+.header-date[data-slot_date="11"]{
+  left: 371px;
+}
+.header-date[data-slot_date="12"]{
+  left: 408px;
+}
+.header-date[data-slot_date="13"]{
+  left: 445px;
+}
+.header-date[data-slot_date="14"]{
+  left: 482px;
+}
+.header-date[data-slot_date="15"]{
+  left: 519px;
+}
+.header-date[data-slot_date="16"]{
+  left: 556px;
+}
+.header-date[data-slot_date="17"]{
+  left: 593px;
+}
+.header-date[data-slot_date="18"]{
+  left: 630px;
+}
+.header-date[data-slot_date="19"]{
+  left: 667px;
+}
+.header-date[data-slot_date="20"]{
+  left: 704px;
+}
+.header-date[data-slot_date="21"]{
+  left: 741px;
+}
+.header-date[data-slot_date="22"]{
+  left: 778px;
+}
+.header-date[data-slot_date="23"]{
+  left: 815px;
+}
+.header-date[data-slot_date="24"]{
+  left: 852px;
+}
+.header-date[data-slot_date="25"]{
+  left: 889px;
+}
+.header-date[data-slot_date="26"]{
+  left: 926px;
+}
+.header-date[data-slot_date="27"]{
+  left: 963px;
+}
+.header-date[data-slot_date="28"]{
+  left: 1000px;
+}
+.header-date[data-slot_date="29"]{
+  left: 1037px;
+}
+.header-date[data-slot_date="30"]{
+  left: 1074px;
+}
+.header-date[data-slot_date="31"]{
+  left: 1111px;
+}
+
+@media (min-width: 1900px) {
+	.header-date[data-slot_date="1"]{
+	  left: 1px;
+	}
+	.header-date[data-slot_date="2"]{
+	  left: 50px;
+	}
+	.header-date[data-slot_date="3"]{
+	  left: 100px;
+	}
+	.header-date[data-slot_date="4"]{
+	  left: 150px;
+	}
+	.header-date[data-slot_date="5"]{
+	  left: 200px;
+	}
+	.header-date[data-slot_date="6"]{
+	  left: 250px;
+	}
+	.header-date[data-slot_date="7"]{
+	  left: 300px;
+	}
+	.header-date[data-slot_date="8"]{
+	  left: 350px;
+	}
+	.header-date[data-slot_date="9"]{
+	  left: 400px;
+	}
+	.header-date[data-slot_date="10"]{
+	  left: 450px;
+	}
+	.header-date[data-slot_date="11"]{
+	  left: 500px;
+	}
+	.header-date[data-slot_date="12"]{
+	  left: 550px;
+	}
+	.header-date[data-slot_date="13"]{
+	  left: 600px;
+	}
+	.header-date[data-slot_date="14"]{
+	  left: 650px;
+	}
+	.header-date[data-slot_date="15"]{
+	  left: 700px;
+	}
+	.header-date[data-slot_date="16"]{
+	  left: 750px;
+	}
+	.header-date[data-slot_date="17"]{
+	  left: 800px;
+	}
+	.header-date[data-slot_date="18"]{
+	  left: 850px;
+	}
+	.header-date[data-slot_date="19"]{
+	  left: 900px;
+	}
+	.header-date[data-slot_date="20"]{
+	  left: 950px;
+	}
+	.header-date[data-slot_date="21"]{
+	  left: 1000px;
+	}
+	.header-date[data-slot_date="22"]{
+	  left: 1050px;
+	}
+	.header-date[data-slot_date="23"]{
+	  left: 1100px;
+	}
+	.header-date[data-slot_date="24"]{
+	  left: 1150px;
+	}
+	.header-date[data-slot_date="25"]{
+	  left: 1200px;
+	}
+	.header-date[data-slot_date="26"]{
+	  left: 1250px;
+	}
+	.header-date[data-slot_date="27"]{
+	  left: 1300px;
+	}
+	.header-date[data-slot_date="28"]{
+	  left: 1350px;
+	}
+	.header-date[data-slot_date="29"]{
+	  left: 1400px;
+	}
+	.header-date[data-slot_date="30"]{
+	  left: 1450px;
+	}
+	.header-date[data-slot_date="31"]{
+	  left: 1500px;
+	}
+}
+
+/*
+@media (min-width: 2560px) {
+	.header-date[data-slot_date="1"]{
+	  left: 1px;
+	}
+	.header-date[data-slot_date="2"]{
+	  left: 59px;
+	}
+	.header-date[data-slot_date="3"]{
+	  left: 117px;
+	}
+	.header-date[data-slot_date="4"]{
+	  left: 175px;
+	}
+	.header-date[data-slot_date="5"]{
+	  left: 232px;
+	}
+	.header-date[data-slot_date="6"]{
+	  left: 290px;
+	}
+	.header-date[data-slot_date="7"]{
+	  left: 348px;
+	}
+	.header-date[data-slot_date="8"]{
+	  left: 406px;
+	}
+	.header-date[data-slot_date="9"]{
+	  left: 464px;
+	}
+	.header-date[data-slot_date="10"]{
+	  left: 522px;
+	}
+	.header-date[data-slot_date="11"]{
+	  left: 580px;
+	}
+	.header-date[data-slot_date="12"]{
+	  left: 638px;
+	}
+	.header-date[data-slot_date="13"]{
+	  left: 696px;
+	}
+	.header-date[data-slot_date="14"]{
+	  left: 754px;
+	}
+	.header-date[data-slot_date="15"]{
+	  left: 812px;
+	}
+	.header-date[data-slot_date="16"]{
+	  left: 870px;
+	}
+	.header-date[data-slot_date="17"]{
+	  left: 928px;
+	}
+	.header-date[data-slot_date="18"]{
+	  left: 986px;
+	}
+	.header-date[data-slot_date="19"]{
+	  left: 1044px;
+	}
+	.header-date[data-slot_date="20"]{
+	  left: 1102px;
+	}
+	.header-date[data-slot_date="21"]{
+	  left: 1160px;
+	}
+	.header-date[data-slot_date="22"]{
+	  left: 1218px;
+	}
+	.header-date[data-slot_date="23"]{
+	  left: 1276px;
+	}
+	.header-date[data-slot_date="24"]{
+	  left: 1334px;
+	}
+	.header-date[data-slot_date="25"]{
+	  left: 1392px;
+	}
+	.header-date[data-slot_date="26"]{
+	  left: 1450px;
+	}
+	.header-date[data-slot_date="27"]{
+	  left: 1508px;
+	}
+	.header-date[data-slot_date="28"]{
+	  left: 1566px;
+	}
+	.header-date[data-slot_date="29"]{
+	  left: 1624px;
+	}
+	.header-date[data-slot_date="30"]{
+	  left: 1682px;
+	}
+	.header-date[data-slot_date="31"]{
+	  left: 1740px;
+	}
+}
+*/

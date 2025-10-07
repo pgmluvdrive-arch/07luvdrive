@@ -1,0 +1,116 @@
+.lucky-bg {
+    background-image: url(../images/random/11-11-spin-game/spin-background.jpg)!important;
+    background-size: cover;
+    background-position: bottom;
+    padding: 10px 0;
+}
+
+/* set (heigh, width) spin default  */
+.spin-window {
+	width: 75px;
+	height: 90px;
+}
+  
+.boxes {
+	transition: transform 1s ease-in-out;
+}
+
+/* icon show in spin-window */
+.box {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 4rem; /* size icon */
+}
+
+.h-spin {
+	height: 130px;
+}
+
+.modal-img {
+	background-position: center;
+	background-size: cover;
+	max-width: 500px;
+}
+
+.cursor-pointer {
+	cursor: pointer !important;
+}
+
+.d-btn-h {
+	height: 42px;
+}
+
+.w-100-px {
+	width: 100px;
+}
+
+/*#spinner:active,
+#reseter:active {
+	width: 95px;
+}*/
+
+.position-first,
+.position-second,
+.position-third {
+	top: 3px;
+}
+
+.position-first {
+	left: -153px;
+}
+
+.position-second {
+	left: -53px;
+}
+
+.position-third {
+	left: 46px;
+}
+
+.bg-transparent {
+	background-color: transparent !important;
+}
+
+@media only screen and (min-width: 1440px) {
+	/* set (heigh, width) spin default  */
+	.spin-window {
+		width: 141px;
+		height: 175px;
+	}
+
+	.h-spin {
+		height: 240px;
+	}
+
+	.position-first,
+	.position-second,
+	.position-third {
+		top: 14px;
+	}
+
+	.position-first {
+		left: -269px;
+	}
+
+	.position-second {
+		left: -86px;
+	}
+
+	.position-third {
+		left: 97px;
+	}
+
+	.d-btn-h {
+		height: 63px;
+	}
+	
+	.w-100-px {
+		width: 150px;
+	}
+
+	/*#spinner:active,
+	#reseter:active {
+		width: 140px;
+	}*/
+}

@@ -1,0 +1,590 @@
+.grid-half[data-left="0"]{
+  display: none;
+}
+.grid-half[data-left="1"]{
+  margin-left: 19px!important;
+}
+.grid-half[data-left="2"]{
+  margin-left: 57px!important;
+}
+.grid-half[data-left="3"]{
+  margin-left: 94px!important;
+}
+.grid-half[data-left="4"]{
+  margin-left: 130px!important;
+}
+.grid-half[data-left="5"]{
+  margin-left: 168px!important;
+}
+.grid-half[data-left="6"]{
+  margin-left: 204px!important;
+}
+.grid-half[data-left="7"]{
+  margin-left: 242px!important;
+}
+.grid-half[data-left="8"]{
+  margin-left: 279px!important;
+}
+.grid-half[data-left="9"]{
+  margin-left: 316px!important;
+}
+.grid-half[data-left="10"]{
+  margin-left: 352px!important;
+}
+.grid-half[data-left="11"]{
+  margin-left: 390px!important;
+}
+.grid-half[data-left="12"]{
+  margin-left: 426px!important;
+}
+.grid-half[data-left="13"]{
+  margin-left: 464px!important;
+}
+.grid-half[data-left="14"]{
+  margin-left: 501px!important;
+}
+.grid-half[data-left="15"]{
+  margin-left: 538px!important;
+}
+.grid-half[data-left="16"]{
+  margin-left: 575px!important;
+}
+.grid-half[data-left="17"]{
+  margin-left: 612px!important;
+}
+.grid-half[data-left="18"]{
+  margin-left: 649px!important;
+}
+.grid-half[data-left="19"]{
+  margin-left: 686px!important;
+}
+.grid-half[data-left="20"]{
+  margin-left: 722px!important;
+}
+.grid-half[data-left="21"]{
+  margin-left: 760px!important;
+}
+.grid-half[data-left="22"]{
+  margin-left: 797px!important;
+}
+.grid-half[data-left="23"]{
+  margin-left: 834px!important;
+}
+.grid-half[data-left="24"]{
+  margin-left: 871px!important;
+}
+.grid-half[data-left="25"]{
+  margin-left: 908px!important;
+}
+.grid-half[data-left="26"]{
+  margin-left: 945px!important;
+}
+.grid-half[data-left="27"]{
+  margin-left: 982px!important;
+}
+.grid-half[data-left="28"]{
+  margin-left: 1019px!important;
+}
+.grid-half[data-left="29"]{
+  margin-left: 1055px!important;
+}
+.grid-half[data-left="30"]{
+  margin-left: 1093px!important;
+}
+.grid-half[data-left="31"]{
+  margin-left: 1132px!important;
+}
+
+/*have booking*/
+.grid-half[data-left-has="0"]{
+  display: none;
+}
+.grid-half[data-left-has="1"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="2"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="3"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="4"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="5"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="6"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="7"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="8"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="9"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="10"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="11"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="12"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="13"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="14"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="15"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="16"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="17"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="18"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="19"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="20"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="21"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="22"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="23"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="24"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="25"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="26"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="27"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="28"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="29"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="30"]{
+  margin-left: 18px!important;
+}
+.grid-half[data-left-has="31"]{
+  margin-left: 18px!important;
+}
+
+@media (min-width: 1900px) {
+  .grid-half[data-left="0"]{
+    display: none;
+  }
+  .grid-half[data-left="1"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left="2"]{
+    margin-left: 75px!important;
+  }
+  .grid-half[data-left="3"]{
+    margin-left: 125px!important;
+  }
+  .grid-half[data-left="4"]{
+    margin-left: 175px!important;
+  }
+  .grid-half[data-left="5"]{
+    margin-left: 225px!important;
+  }
+  .grid-half[data-left="6"]{
+    margin-left: 275px!important;
+  }
+  .grid-half[data-left="7"]{
+    margin-left: 325px!important;
+  }
+  .grid-half[data-left="8"]{
+    margin-left: 375px!important;
+  }
+  .grid-half[data-left="9"]{
+    margin-left: 425px!important;
+  }
+  .grid-half[data-left="10"]{
+    margin-left: 475px!important;
+  }
+  .grid-half[data-left="11"]{
+    margin-left: 525px!important;
+  }
+  .grid-half[data-left="12"]{
+    margin-left: 575px!important;
+  }
+  .grid-half[data-left="13"]{
+    margin-left: 625px!important;
+  }
+  .grid-half[data-left="14"]{
+    margin-left: 675px!important;
+  }
+  .grid-half[data-left="15"]{
+    margin-left: 725px!important;
+  }
+  .grid-half[data-left="16"]{
+    margin-left: 775px!important;
+  }
+  .grid-half[data-left="17"]{
+    margin-left: 825px!important;
+  }
+  .grid-half[data-left="18"]{
+    margin-left: 875px!important;
+  }
+  .grid-half[data-left="19"]{
+    margin-left: 925px!important;
+  }
+  .grid-half[data-left="20"]{
+    margin-left: 975px!important;
+  }
+  .grid-half[data-left="21"]{
+    margin-left: 1025px!important;
+  }
+  .grid-half[data-left="22"]{
+    margin-left: 1075px!important;
+  }
+  .grid-half[data-left="23"]{
+    margin-left: 1125px!important;
+  }
+  .grid-half[data-left="24"]{
+    margin-left: 1175px!important;
+  }
+  .grid-half[data-left="25"]{
+    margin-left: 1225px!important;
+  }
+  .grid-half[data-left="26"]{
+    margin-left: 1275px!important;
+  }
+  .grid-half[data-left="27"]{
+    margin-left: 1325px!important;
+  }
+  .grid-half[data-left="28"]{
+    margin-left: 1375px!important;
+  }
+  .grid-half[data-left="29"]{
+    margin-left: 1425px!important;
+  }
+  .grid-half[data-left="30"]{
+    margin-left: 1475px!important;
+  }
+  .grid-half[data-left="31"]{
+    margin-left: 1525px!important;
+  }
+
+  /*have booking*/
+  .grid-half[data-left-has="0"]{
+    display: none;
+  }
+  .grid-half[data-left-has="1"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="2"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="3"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="4"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="5"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="6"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="7"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="8"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="9"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="10"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="11"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="12"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="13"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="14"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="15"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="16"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="17"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="18"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="19"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="20"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="21"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="22"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="23"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="24"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="25"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="26"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="27"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="28"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="29"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="30"]{
+    margin-left: 25px!important;
+  }
+  .grid-half[data-left-has="31"]{
+    margin-left: 25px!important;
+  }
+}
+
+/*
+@media (min-width: 2560px) {
+  .grid-half[data-left="0"]{
+    display: none;
+  }
+  .grid-half[data-left="1"]{
+    margin-left: 32px!important;
+  }
+  .grid-half[data-left="2"]{
+    margin-left: 88px!important;
+  }
+  .grid-half[data-left="3"]{
+    margin-left: 146px!important;
+  }
+  .grid-half[data-left="4"]{
+    margin-left: 204px!important;
+  }
+  .grid-half[data-left="5"]{
+    margin-left: 262px!important;
+  }
+  .grid-half[data-left="6"]{
+    margin-left: 320px!important;
+  }
+  .grid-half[data-left="7"]{
+    margin-left: 378px!important;
+  }
+  .grid-half[data-left="8"]{
+    margin-left: 436px!important;
+  }
+  .grid-half[data-left="9"]{
+    margin-left: 494px!important;
+  }
+  .grid-half[data-left="10"]{
+    margin-left: 554px!important;
+  }
+  .grid-half[data-left="11"]{
+    margin-left: 610px!important;
+  }
+  .grid-half[data-left="12"]{
+    margin-left: 668px!important;
+  }
+  .grid-half[data-left="13"]{
+    margin-left: 726px!important;
+  }
+  .grid-half[data-left="14"]{
+    margin-left: 784px!important;
+  }
+  .grid-half[data-left="15"]{
+    margin-left: 842px!important;
+  }
+  .grid-half[data-left="16"]{
+    margin-left: 900px!important;
+  }
+  .grid-half[data-left="17"]{
+    margin-left: 958px!important;
+  }
+  .grid-half[data-left="18"]{
+    margin-left: 1016px!important;
+  }
+  .grid-half[data-left="19"]{
+    margin-left: 1074px!important;
+  }
+  .grid-half[data-left="20"]{
+    margin-left: 1130px!important;
+  }
+  .grid-half[data-left="21"]{
+    margin-left: 1190px!important;
+  }
+  .grid-half[data-left="22"]{
+    margin-left: 1248px!important;
+  }
+  .grid-half[data-left="23"]{
+    margin-left: 1306px!important;
+  }
+  .grid-half[data-left="24"]{
+    margin-left: 1362px!important;
+  }
+  .grid-half[data-left="25"]{
+    margin-left: 1422px!important;
+  }
+  .grid-half[data-left="26"]{
+    margin-left: 1480px!important;
+  }
+  .grid-half[data-left="27"]{
+    margin-left: 1538px!important;
+  }
+  .grid-half[data-left="28"]{
+    margin-left: 1596px!important;
+  }
+  .grid-half[data-left="29"]{
+    margin-left: 1654px!important;
+  }
+  .grid-half[data-left="30"]{
+    margin-left: 1712px!important;
+  }
+  .grid-half[data-left="31"]{
+    margin-left: 1770px!important;
+  }
+
+
+  .grid-half[data-left-has="0"]{
+    display: none;
+  }
+  .grid-half[data-left-has="1"]{
+    margin-left: 31px!important;
+  }
+  .grid-half[data-left-has="2"]{
+    margin-left: 50px!important;
+  }
+  .grid-half[data-left-has="3"]{
+    margin-left: 71px!important;
+  }
+  .grid-half[data-left-has="4"]{
+    margin-left: 92px!important;
+  }
+  .grid-half[data-left-has="5"]{
+    margin-left: 113px!important;
+  }
+  .grid-half[data-left-has="6"]{
+    margin-left: 134px!important;
+  }
+  .grid-half[data-left-has="7"]{
+    margin-left: 155px!important;
+  }
+  .grid-half[data-left-has="8"]{
+    margin-left: 176px!important;
+  }
+  .grid-half[data-left-has="9"]{
+    margin-left: 197px!important;
+  }
+  .grid-half[data-left-has="10"]{
+    margin-left: 218px!important;
+  }
+  .grid-half[data-left-has="11"]{
+    margin-left: 239px!important;
+  }
+  .grid-half[data-left-has="12"]{
+    margin-left: 260px!important;
+  }
+  .grid-half[data-left-has="13"]{
+    margin-left: 281px!important;
+  }
+  .grid-half[data-left-has="14"]{
+    margin-left: 300px!important;
+  }
+  .grid-half[data-left-has="15"]{
+    margin-left: 323px!important;
+  }
+  .grid-half[data-left-has="16"]{
+    margin-left: 344px!important;
+  }
+  .grid-half[data-left-has="17"]{
+    margin-left: 365px!important;
+  }
+  .grid-half[data-left-has="18"]{
+    margin-left: 386px!important;
+  }
+  .grid-half[data-left-has="19"]{
+    margin-left: 407px!important;
+  }
+  .grid-half[data-left-has="20"]{
+    margin-left: 428px!important;
+  }
+  .grid-half[data-left-has="21"]{
+    margin-left: 449px!important;
+  }
+  .grid-half[data-left-has="22"]{
+    margin-left: 472px!important;
+  }
+  .grid-half[data-left-has="23"]{
+    margin-left: 491px!important;
+  }
+  .grid-half[data-left-has="24"]{
+    margin-left: 512px!important;
+  }
+  .grid-half[data-left-has="25"]{
+    margin-left: 533px!important;
+  }
+  .grid-half[data-left-has="26"]{
+    margin-left: 554px!important;
+  }
+  .grid-half[data-left-has="27"]{
+    margin-left: 573px!important;
+  }
+  .grid-half[data-left-has="28"]{
+    margin-left: 596px!important;
+  }
+  .grid-half[data-left-has="29"]{
+    margin-left: 617px!important;
+  }
+  .grid-half[data-left-has="30"]{
+    margin-left: 638px!important;
+  }
+  .grid-half[data-left-has="31"]{
+    margin-left: 659px!important;
+  }
+}
+*/

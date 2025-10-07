@@ -1,0 +1,74 @@
+/*form-control*/
+.form-control {
+    width: 100%;
+    background: 0 0;
+    border: none;
+    outline: 0;
+    border-bottom: 1px solid #ff6633;
+    height: 30px;
+    line-height: 30px;
+    box-sizing: border-box;
+    border-radius: 0;
+}
+.form-control:focus {
+    border-color: #ff6633;
+    box-shadow: none;
+}
+
+.padding-top-100 {
+    overflow: hidden;
+    padding-top: 100px;
+}
+
+/*Login*/
+.login-form {
+    position: relative;
+    min-height: 630px;
+    width: 350px;
+    padding-bottom: 30px;
+    margin: 0 auto;
+}
+.login-form::before {
+    position: absolute;
+    content: "";
+    width: 1407px;
+    height: 673px;
+    top: -50px;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    background: url(/assets/images/admin/login-bg.png) no-repeat;
+    background-size: contain;
+}
+.box-login{
+    max-width: 100%;
+    padding: 45px 32px 58px;
+    margin: auto;
+    position: relative;
+    border-radius: 15px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.25);
+    background: #fff;
+}
+
+@media screen and (max-width: 991px)
+{
+    .login-form {
+        min-height: 450px;
+    }
+    .login-form::before {
+        width: 985px;
+        height: 471px;
+    }    
+    .padding-top-sm-50{
+        padding-top: 50px;
+    }
+    .box-login {
+        padding: 50px 15px;
+    }
+}
+@media screen and (max-width: 520px)
+{
+    .login-form {
+        width: 310px;
+    }
+}

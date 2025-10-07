@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>รถเช่าขับเอง กิ่งแก้ว ใกล้สุวรรณภูมิ | เช่ารถง่าย</title>
+<meta name="description" content="บริการรถเช่าขับเองสาขากิ่งแก้ว ใกล้สนามบินสุวรรณภูมิ ฟรีรับ-ส่ง ไม่ใช้บัตรเครดิต รถใหม่หลายรุ่น จองง่าย">
+<link rel="canonical" href="https://www.yoursite.com/car-rental-bangkok/kingkaew/">
+<style>
+/* CSS เหมือน Template ก่อนหน้า */
+body { font-family: Arial, sans-serif; line-height:1.6; margin:0; padding:0; color:#333;}
+header { background:#007BFF; color:#fff; padding:20px 10px; text-align:center;}
+h1 { margin:0; font-size:2rem;}
+section { padding:20px 10px; max-width:900px; margin:0 auto;}
+h2 { color:#007BFF; margin-top:30px;}
+h3 { color:#0056b3; margin-top:20px;}
+ul { list-style-type: disc; padding-left:20px;}
+a { color:#007BFF; text-decoration:none;}
+a:hover { text-decoration:underline;}
+.cta { display:inline-block; margin-top:10px; padding:10px 20px; background:#28a745; color:#fff; border-radius:5px; text-decoration:none;}
+footer { background:#f4f4f4; padding:15px 10px; text-align:center; font-size:0.9rem; color:#555; margin-top:30px;}
+.carousel { position: relative; max-width: 100%; margin: 20px auto; overflow: hidden; border-radius:8px;}
+.carousel-track { display:flex; transition: transform 0.5s ease; }
+.carousel-slide { min-width:100%; box-sizing:border-box; }
+.carousel-slide img { width:100%; display:block; }
+.carousel-buttons { text-align:center; margin-top:10px;}
+.carousel-buttons button { padding:5px 10px; margin:0 5px; cursor:pointer; border:none; background:#007BFF; color:#fff; border-radius:5px;}
+.reels { display:flex; overflow-x:auto; gap:10px; margin-top:20px; }
+.reels video { width:250px; border-radius:8px; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>รถเช่าขับเองสาขากิ่งแก้ว – ใกล้สนามบินสุวรรณภูมิ</h1>
+</header>
+
+<section>
+<p>บริการรถเช่าขับเองสาขากิ่งแก้วของเราพร้อมมอบความสะดวกสบาย ใกล้สนามบินสุวรรณภูมิ เดินทางเข้าเมืองหรือออกต่างจังหวัดสะดวก รวดเร็ว และปลอดภัย <a href="/car-rental-bangkok/">ดูบริการรถเช่าขับเองทั้งหมดในกรุงเทพฯ</a></p>
+</section>
+
+<section>
+<h2>ภาพรถจริงของเรา (Carousel)</h2>
+<div class="carousel">
+  <div class="carousel-track">
+    <div class="carousel-slide"><img src="https://via.placeholder.com/800x400?text=Toyota+Altis" alt="Toyota Altis กิ่งแก้ว"></div>
+    <div class="carousel-slide"><img src="https://via.placeholder.com/800x400?text=Honda+Civic" alt="Honda Civic กิ่งแก้ว"></div>
+    <div class="carousel-slide"><img src="https://via.placeholder.com/800x400?text=Mitsubishi+Pajero" alt="Mitsubishi Pajero กิ่งแก้ว"></div>
+  </div>
+</div>
+<div class="carousel-buttons">
+<button onclick="prevSlide()">ก่อนหน้า</button>
+<button onclick="nextSlide()">ถัดไป</button>
+</div>
+</section>
+
+<section>
+<h2>Reels & Video Preview</h2>
+<div class="reels">
+<video controls src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+<video controls src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+<video controls src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+</div>
+</section>
+
+<section>
+<h2>ทำไมต้องเลือกเช่ารถขับเองที่กิ่งแก้ว</h2>
+<ul>
+<li>ใกล้สนามบินสุวรรณภูมิ</li>
+<li>ฟรีบริการรับ-ส่งรถ</li>
+<li>ไม่ต้องใช้บัตรเครดิต</li>
+<li><a href="/car-rental-bangkok/onnut/">ลูกค้าฝั่งสุขุมวิท แนะนำรถเช่าอ่อนนุช</a></li>
+<li><a href="/car-rental-bangkok/bangna/">ลูกค้าโซนตะวันออก แนะนำรถเช่าบางนา</a></li>
+</ul>
+</section>
+
+<section>
+<h2>โปรโมชั่นและราคาพิเศษ</h2>
+<p>ราคาเริ่มต้นเพียงวันละ 600 บาท พร้อมส่วนลดเมื่อเช่าระยะยาว</p>
+<a href="https://line.me/ti/p/yourlineid" class="cta">จองรถเลย</a>
+</section>
+
+<footer>
+<p>&copy; 2025 Your Car Rental Bangkok</p>
+</footer>
+
+<script>
+const track = document.querySelector('.carousel-track');
+let index = 0;
+function showSlide(i) {
+  const slides = document.querySelectorAll('.carousel-slide');
+  if(i < 0) index = slides.length -1;
+  else if(i >= slides.length) index = 0;
+  else index = i;
+  track.style.transform = 'translateX(-'+(index*100)+'%)';
+}
+function nextSlide(){ showSlide(index+1); }
+function prevSlide(){ showSlide(index-1); }
+</script>
+
+</body>
+</html>

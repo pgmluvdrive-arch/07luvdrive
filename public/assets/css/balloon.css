@@ -1,0 +1,394 @@
+@import url('https://fonts.googleapis.com/css2?family=Itim&family=Kanit&family=Noto+Serif+SC&display=swap');
+:root {
+	--board-width: 400px;
+	--board-height: 0px;
+	--game-width: 0px;
+	--game-height: 0px;
+	--balloon-size: 0px;
+}
+.balloon-game-bg{
+	background-image: url(../images/random/balloon-game/bg.png);
+  background-size: cover;
+  background-position: bottom;
+  padding: 10px 0;
+  font-family: 'Itim', cursive!important;
+	font-family: 'Kanit', sans-serif;
+	font-family: 'Noto Serif SC', serif;
+}
+.balloon-game-bg .text-shadow{
+	text-shadow: -4px -4px 0 #ff3600, -1px -4px 0 #ff3600, -4px -2px 0 #ff3600, 0px -2px 0 #ff3600, 2px -4px 0 #ff3600, 4px -4px 0 #ff3600, 5px -2px 0 #ff3600, 5px 1px 0 #ff3600, 3px 3px 0 #ff3600, 4px 3px 0 #ff3600, 2px 4px 0 #ff3600, -1px 4px 0 #ff3600, -4px 4px 0 #ff3600;
+}
+
+.board {
+	overflow: hidden;
+	width: var(--game-width);
+	height: var(--game-height);
+	cursor: auto;
+	position: absolute;
+	/*bottom: 0%;
+  left: 23%;*/
+}
+
+.balloon {
+	--speed: 3.5s;
+	--end-pos-x: 0;
+	--start-pos-x: 0;
+	--balloon-start: var(--game-height);
+	position: absolute;
+	display: none;
+	width: var(--balloon-size);
+	height: var(--balloon-size);
+	animation: rise var(--speed) 1 cubic-bezier(0.19, 1, 0.22, 1) forwards;
+	animation-play-state: paused;
+	cursor: grab;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+}
+
+.balloon:active {
+  	cursor: grabbing;
+}
+
+.balloon:hover {
+  	animation-play-state: paused !important;
+}
+
+.balloon > .inner {
+ 	width: 100%;
+  height: 100%;
+  background-image: url(../images/random/balloon-game/balloon-point.png);
+  border-radius: 50%;
+  animation: pop 0.5s 1 cubic-bezier(0.19, 1, 0.22, 1) forwards;
+  animation-play-state: paused;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.max-width-board {
+	max-width: var(--board-width);
+}
+
+.width-board {
+	width: var(--board-width);
+}
+
+.height-board {
+	height: var(--board-height);
+}
+
+.bg-img {
+	width: 100%;
+	z-index: -1;
+}
+
+#buttonSubmit:active,
+#buttonPlay:active,
+#buttonSpeacker:active {
+	transform: scale(0.8);
+}
+
+.width-button-play {
+	width: 170px;
+}
+
+.width-button-side {
+	width: 81px;
+}
+
+/*********/
+/* modal */
+/*********/
+.modal-bg-score{
+	background-image: url(/public/assets/images/random/balloon-game/modal-bg.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position-x: center;
+}
+.modal-bg-leaderboard{
+	background-image: url(/public/assets/images/random/balloon-game/score-board.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position-x: center;
+  height: 550px;
+}
+.font-score {
+  font-size: 65px;
+  color: #f26840;
+  text-shadow: 2px 3px 2px #9a8873;
+  font-weight: 700;
+  text-align: left;
+  padding-left: 32%;
+  padding-top: 8%;
+}
+.btn-close-score{
+	background-image: url(/public/assets/images/random/balloon-game/modal-button.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  color: #fff0;
+  width: 100%;
+  background-position-x: center;
+  height: 60px;
+}
+.btn-close-score:hover{
+	color: #fff0;
+}
+
+.btn-close-leaderboard{
+	background-image: url(/public/assets/images/random/balloon-game/close-leaderboard.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  color: #fff0;
+  width: 100%;
+  background-position-x: center;
+  height: 60px;
+}
+.btn-close-leaderboard:hover{
+	color: #fff0;
+}
+.btn-close-bottom{
+	position: fixed;
+  bottom: 23%;
+}
+.bg-inside-list {
+	background-color: #d7d2d2;
+	border: 5px solid #fff;
+}
+
+.bg-inside-bg {
+	background-color: #f5aa88;
+	border: 5px solid #fff;
+}
+
+
+.position-star {
+	top: 28%;
+	right: 15%;
+	left: 15%;
+}
+
+.position-score {
+	top: 53%;
+	right: 42%;
+}
+
+.position-button {
+	bottom: 12%;
+	right: 35%;
+	left: 35%;
+}
+
+.position-score-top {
+	top: 19%;
+	left: 12%;
+}
+
+.position-score-bottom {
+	bottom: 13%;
+	left: 12%;
+}
+
+.bg-f0582b{
+	background-color: #f0582b!important;
+}
+.tb-leaderboard{
+	display: inline-table;
+	width: 100%;
+}
+.td-background{
+  background: #f8eadd;
+}
+.td-padding-left{
+	padding-left: 10px;
+}
+.td-padding-right{
+	padding-right: 10px;
+}
+.td-padding-top{
+	padding-top: 10px;
+}
+.td-padding-bottom{
+	padding-bottom: 10px;
+}
+.tb-leaderboard-border-top {
+	border-top: 3px solid #fff!important;
+}
+.tb-leaderboard-border-left {
+	border-left: 3px solid #fff!important;
+}
+.tb-leaderboard-border-right {
+	border-right: 3px solid #fff!important;
+}
+.tb-leaderboard-border-bottom {
+	border-bottom: 3px solid #fff!important;
+}
+.tb-leaderboard-border-top-left-radius {
+  border-top-left-radius: 10px;
+}
+.tb-leaderboard-border-top-right-radius {
+  border-top-right-radius: 10px;
+}
+.tb-leaderboard-border-bottom-left-radius {
+  border-bottom-left-radius: 10px;
+}
+.tb-leaderboard-border-bottom-right-radius {
+  border-bottom-right-radius: 10px;
+}
+
+.text-leaderboard{
+	width: 250px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.margin-top-11{
+	margin-top: 11%
+}
+.margin-top-15{
+	margin-top: 15%
+}
+
+@keyframes rise {
+	0% {
+		transform: translateX(var(--start-pos-x)) translateY(var(--balloon-start));
+	}
+	100% {
+		transform: translateX(var(--end-pos-x)) translateY(calc(var(--balloon-size) * -2.25));
+	}
+}
+
+@keyframes pop {
+	0% {
+		transform: scale(1);
+		opacity: 1;
+	}
+
+	100% {
+		transform: scale(0.1);
+		opacity: 0;
+		cursor: auto;
+	}
+}
+
+@media screen and (min-width: 1023px) and (max-width: 1439px){
+	.w-md-45 {
+    width: 32% !important;
+	}
+	.font-score {
+		font-size: 60px;
+    padding-left: 38%;
+    padding-top: 5%;
+	}
+	.tb-leaderboard{
+		width: 63%;
+	}
+	.btn-close-bottom{
+		bottom: 23%;
+	}
+}
+@media screen and (min-width: 769px) and (max-width: 1022px){
+	.font-score {
+		font-size: 60px;
+		padding-left: 29%;
+    padding-top: 8%;
+	}
+	.tb-leaderboard{
+		width: 60%;
+	}
+	.btn-close-bottom{
+		bottom: 49%;
+	}
+}
+
+@media screen and (min-width: 415px) and (max-width: 768px) {
+	.balloon-game-bg .text-shadow {
+	    text-shadow: -3px -2px 0 #ff3600, -1px -2px 0 #ff3600, 1px -2px 0 #ff3600, 2px 1px 0 #ff3600, 2px -2px 0 #ff3600, 2px -1px 0 #ff3600, 2px 0px 0 #ff3600, 2px 2px 0 #ff3600, -3px 0px 0 #ff3600, -1px 2px 0 #ff3600, 0px 2px 0 #ff3600, -3px 2px 0 #ff3600;
+	}
+	.width-button-play {
+		width: 40%;
+	}
+	.width-button-side {
+		width: 25%;
+	}
+	.font-score {
+		padding-top: 12%;
+    padding-left: 36%;
+	}
+	.tb-leaderboard{
+		width: 72%;
+	}
+	.modal-bg-leaderboard{
+		height: 460px;
+	}
+	.btn-close-bottom{
+		bottom: 26%;
+	}
+}
+
+
+@media screen and (min-width: 390px) and (max-width: 414px) {
+	.balloon-game-bg .text-shadow {
+	    text-shadow: -3px -2px 0 #ff3600, -1px -2px 0 #ff3600, 1px -2px 0 #ff3600, 2px 1px 0 #ff3600, 2px -2px 0 #ff3600, 2px -1px 0 #ff3600, 2px 0px 0 #ff3600, 2px 2px 0 #ff3600, -3px 0px 0 #ff3600, -1px 2px 0 #ff3600, 0px 2px 0 #ff3600, -3px 2px 0 #ff3600;
+	}
+	.width-button-play {
+		width: 40%;
+	}
+	.width-button-side {
+		width: 25%;
+	}
+	.font-score {
+		padding-top: 19%;
+	}
+	.tb-leaderboard{
+		width: 90%;
+	}
+	.modal-bg-leaderboard{
+		height: 440px;
+	}
+	.btn-close-bottom{
+		bottom: 30%;
+	}
+}
+
+@media screen and (min-width: 321px) and (max-width: 389px) {
+	.balloon-game-bg .text-shadow {
+	    text-shadow: -3px -2px 0 #ff3600, -1px -2px 0 #ff3600, 1px -2px 0 #ff3600, 2px 1px 0 #ff3600, 2px -2px 0 #ff3600, 2px -1px 0 #ff3600, 2px 0px 0 #ff3600, 2px 2px 0 #ff3600, -3px 0px 0 #ff3600, -1px 2px 0 #ff3600, 0px 2px 0 #ff3600, -3px 2px 0 #ff3600;
+	}
+	.width-button-play {
+		width: 40%;
+	}
+	.width-button-side {
+		width: 25%;
+	}
+	.font-score {
+		padding-top: 20%;
+	}
+	.tb-leaderboard{
+	}
+	.modal-bg-leaderboard{
+		height: 440px;
+	}
+	.btn-close-bottom{
+		bottom: 23%;
+	}
+}
+
+@media screen and (max-width: 320px) {
+	.font-score {
+		padding-top: 17%;
+		font-size: 52px;
+	}
+	.btn-close-score{
+		height: 52px!important;
+	}
+	.tb-leaderboard{
+		font-size: 12px;
+	}
+	.modal-bg-leaderboard{
+		height: 375px;
+	}
+	.btn-close-bottom{
+		bottom: 20%;
+	}
+}
